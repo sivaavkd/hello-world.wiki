@@ -1,0 +1,6 @@
+#Siva Kumar AVKD
+## Development Manager at Red Hat
+
+Siva brings his diverse experience in Product Delivery, Product Management, User Experience and Design Thinking, Product Development and Deployment using Agile methodologies.  He started his career in software development and built his career with all-round experience across various phases of SDLC.  He is both practitioner and advocate of innovation and hence, 4 patents against his name.  Before joining Red Hat on 5th Oct, Siva was with IBM as Design Practice Leader for IBM Cloud Garage where he used to facilitate Design Thinking workshops for clients, identify what to build and help them build pocs/products.
+
+Siva led Product Development teams and Product management teams of IBM Kenexa Learn suite and IBM Kenexa BrassRing.  He was instrumental in adopting/practicing Scrum and DevOps practices for these SaaS products in Human resource domain catering to millions of candidates/employees and recruiters. He also worked on converting applications from Single tenant to Multi tenant.  Siva led the QA teams to increase the test automation coverage from 20 to 70% and also to include test automation as part of the scrum activities.  He had the unique opportunity where he defined Hills (Trains), user stories, developed those user stories using Microsoft technologies, tested them and deployed to Production.
